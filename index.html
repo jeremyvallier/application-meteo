@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Application météo pour le département de la loire, indique la météo à l'échelle du département.">
+        <!--lien css-->
+        <link rel="stylesheet" href="public/css/styles.css">
+        <!--lien favicon-->
+        <link rel="icon" type="image/png" sizes="16x16" href="public/assets/images/favicon/favicon-16x16.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="public/assets/images/favicon/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="192x192" href="public/assets/images/favicon/android-chrome-192x192.png">
+        <link rel="icon" type="image/png" sizes="512x512" href="public/assets/images/favicon/android-chrome-512x512.png">
+        <link rel="icon" type="image/png" href="public/assets/images/favicon/apple-touch-icon.png">
+        <!--lien google fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <title>Application météo</title>
+    </head>
+    <!--=====CONTENU DE LA PAGE=====-->
+    <body>
+        <!--=====EN TÊTE DU SITE=====-->
+        <header>
+
+        </header>
+        <!--CONTENU PRINCIPAL DE LA PAGE=====-->
+        <main>
+            <div class="container"><!--div contenant le contenu de la page et permettant de le structurer-->
+                <div class="bloc1"><!--div contenant le contenu à mettre en haut de page, permet de l'agencer-->
+                    <div class="time"></div><!--div pour la date/heure du jour plus s'il fait jour/nuit-->
+                    <div class="meteo"></div><!--div pour le temps (météo, température) qu'il fait actuellement-->
+                    <div class="vent"><!--div pour le vent (direction, vitesse) qu'il y a actuellement-->
+                        <img class="boussole" src="public/assets/images/compass.svg" alt="image d'une boussole"><!--Le cadrant de la boussole est un élément fixe-->
+                        <img class="fleche" src="public/assets/images/compass-arrow.svg" alt="flèche de la boussole"><!--La flèche est en position absolute au-dessus du cadrant-->
+                        <p class="vitesseVent"></p><!--balise vide modifier avec un innerText-->
+                    </div>
+                </div>
+                <div class="bloc2"></div><!--div contenant le contenu à mettre au centre de page, permet de l'agencer-->
+                <div class="bloc3"></div><!--div contenant le contenu à mettre en bas de page, permet de l'agencer-->
+            </div>
+        </main>
+        <!--PIED DE PAGE DU SITE=====-->
+        <footer>
+
+        </footer>
+        <script src="scripts.js"></script>
+    </body>
+</html>

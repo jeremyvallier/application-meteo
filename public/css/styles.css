@@ -1,0 +1,243 @@
+/*RESET DE BASE*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 1920px;
+    max-height: 1280px;
+}
+.container{/*Agence le contenu de la page*/
+    width: 95%;
+    margin: auto;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+/*=====bloc1=====*/
+.bloc1{/*Met le contenu de la div bloc1 en ligne en l'espacent et en l'alignant */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.time,.meteo{ /*Gère l'agencement du contenu des div time et meteo*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 30%);
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px -50px 36px -28px inset;
+}
+/*=====div time=====*/
+.time{/*Donne une hauteur à la div time et espace sont contenu*/
+    height: 286px;
+    gap: 1.5rem;
+}
+.time p,.temperature{/*Stylise le p et la class temperature*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 64px;
+    color: rgb(52, 53, 83);
+    font-weight: bold;
+}
+.journee,.soiree{/*Dimensionne le logo*/
+    width: 96px;
+    height: 96px;
+}
+/*=====div meteo=====*/
+.meteo{/*Dimensionne la div meteo et espace sont contenu*/
+    gap: 3rem;
+    width: 560px;
+    height: 494px;
+}
+.texteTemps{/*Stylise la class texteTemps*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 32px;
+    color: rgb(52, 53, 83);
+    font-weight: bold;
+}
+.iconeTemp{/*Dimensionne le logo*/
+    width: 196px;
+    height: 196px;
+}
+/*=====div vent=====*/
+.vent{/*Agence le contenu de la div vent, donne à la div des dimensions et la met en position relative*/
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 383px;
+    height: 383px;
+    background-color: rgba(255, 255, 255, 30%);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px -50px 36px -28px inset;
+}
+.fleche{/*Place la flèche sur la div vent pour par la suite la rendre dynamique en JS*/
+    position: absolute;
+    top: 20%;
+    left: center;
+}
+
+
+.vitesseVent{/* Stylise la class vitesseVent*/
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    color: black;
+    font-weight: bold;
+}
+/*=====bloc2=====*/
+.bloc2{/*Met le contenu de la div bloc2 en ligne en l'espacent et en l'alignant */
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    background-color: rgb(250, 250, 250, 29%);
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px -50px 36px -28px inset;
+}
+.bloc2 div {/*Dimensionne les div du bloc2 et agence leurs contenu*/
+    width: 152px;
+    height: 152px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    background-color: rgba(255, 255, 255, 30%);
+    border-radius: 15px;
+}
+.textePreTem{/* Stylise la class textePreTem*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 16px;
+    color: black;
+}
+.textePreH{/* Stylise la class textePreH*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 16px;
+    color: rgb(52, 53, 83);
+}
+
+.bloc2 div .iconeTemps{/*Dimensionne le logo*/
+    width: 24px;
+    height: 24px;
+}
+/*=====bloc3=====*/
+.bloc3{/*Met le contenu de la div bloc3 en ligne en l'espacent et en l'alignant */
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 30%);
+    border-radius: 15px;
+    gap: 2rem;
+    padding: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px -50px 36px -28px inset;
+}
+.bloc3 div{/*Dimensionne les div du bloc3 et agence leurs contenu*/
+    width: 218px;
+    height: 256px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    background-color: rgba(255, 255, 255, 30%);
+    border-radius: 15px;
+}
+.iconeTem{/*Dimensionne le logo*/
+    width: 95px;
+    height: 95px;
+}
+.textePreTemp{/* Stylise la class textePreTemp*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 22px;
+    color: black;
+}
+.textePreHe{/* Stylise la class textePreHe*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 32px;
+    color: rgb(52, 53, 83);
+}
+/*=====Responsive=====*/
+
+@media (min-width: 551px) and (max-width: 1919px) {/*Modifie l'agencement, autorise le flex-wrap, change l'image de fond, la font-size de certaines class, la dimensions des div du bloc1 et repositionne la fleche de la div vent */
+    *{
+        background-origin: border-box;
+        background-position: center;
+    }
+    .bloc1,.bloc2,.bloc3{
+        flex-wrap: wrap;
+    }
+    .bloc1{
+        gap: 2rem;
+    }
+    .fleche{
+    position: absolute;
+    top: 12%;
+    left: center;
+}
+    .time,.meteo,.vent{
+        width: 60%;
+        height: 100%;
+        margin: auto;
+    }
+    .time p,.vitesseVent{
+        font-size: 32px;
+    }
+    .textePreTem,.textePreH{
+        font-size: 24px;
+    }
+    .iconeTemps{
+        width: 48px;
+        height: 48px;
+    }
+    .textePreH{
+        font-size: 16px;
+    }
+}
+@media (max-width: 550px){/*Modifie l'agencement, l'image de fond, la font-size de certaines class, la dimensions des div du bloc1, change la flex-direction de bloc1 et repositionne la fleche de la div vent */
+    *{
+        background-origin: border-box;
+        background-position: center;
+    }
+    .bloc1{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+    }
+    .fleche{
+    position: absolute;
+    top: 12%;
+    left: center;
+}
+    .time,.meteo,.vent{
+        width: 100%;
+        height: 100%;
+    }
+    .time p{
+        font-size: 48px;
+    }
+   .bloc2{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+   }
+   .bloc3{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+   }
+   .bloc3 div{
+    width: 145px;
+   }
+   .textePreHe{
+    font-size: 24px;
+   }
+}
+@media (max-width: 400px) {/*Modifie la font-size de la date principale*/
+    .time p{
+        font-size: 32px;
+    }
+}
+/*# sourceMappingURL=styles.css.map */
